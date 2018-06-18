@@ -1,3 +1,10 @@
 initialize new node project
 
 `npm init`
+
+***
+
+update _package.json_ file
+
+add `"start": "node server.js"` (where server.js is a name of main application) to the `script` property
+   
