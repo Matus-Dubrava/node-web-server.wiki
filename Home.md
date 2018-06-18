@@ -32,3 +32,11 @@ issue these commands to push project to github
 `git remote add origin https://github.com/Matus-Dubrava/repo-name.git`
 
 `git push -u origin master`
+
+***
+
+`heroku create` create heroku app
+
+`git push heroku` push app to heroku
+
+`heroku open` open app in default browser
