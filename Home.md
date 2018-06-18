@@ -17,3 +17,5 @@ issue command `npm start` to start the server
 `git status` see the current git status 
 
 create `.gitignore` file that will hold all the unnecessary files (such as `node_modules`, `package-lock.json`)
+
+`git add [name]` reqister file/folder with git project 
