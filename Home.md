@@ -21,3 +21,14 @@ create `.gitignore` file that will hold all the unnecessary files (such as `node
 `git add [name]` reqister file/folder with git project 
 
 `git commit -m "some commit message"` commit the changes with message `-m` flag 
+
+
+***
+
+create new repository on github
+
+issue these commands to push project to github
+
+`git remote add origin https://github.com/Matus-Dubrava/repo-name.git`
+
+`git push -u origin master`
