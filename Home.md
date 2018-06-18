@@ -13,4 +13,5 @@ issue command `npm start` to start the server
 ***
 
 `git init` initialize git project
+
 `git status` see the current git status 
